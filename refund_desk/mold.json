@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "product": "refund-desk",
   "client": "Halden Trail",
   "note": "Template mold. The pipeline rewrites each 'source' with the conversation line that confirmed it; a value no person confirmed stays marked default: true.",
@@ -62,6 +62,11 @@
     "timezone": {
       "value": "America/New_York",
       "source": "world: shop runs on US Eastern time",
+      "default": false
+    },
+    "refund_notify_channel": {
+      "value": "approvals",
+      "source": "change order check-change-1: \"From now on, post every refund in #approvals too.\"",
       "default": false
     }
   },
